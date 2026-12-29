@@ -1,0 +1,13 @@
+{
+  "original_rows": 2240,
+  "original_columns": 29,
+  "cleaned_rows": 2240,
+  "cleaned_columns": 31,
+  "missing_cells_before": 24,
+  "missing_cells_after": 0,
+  "missing_income_imputed": 24,
+  "income_median_used": 51381.5,
+  "duplicate_rows_before": 0,
+  "duplicate_rows_after": 0,
+  "potential_income_outliers_flagged": 8
+}
